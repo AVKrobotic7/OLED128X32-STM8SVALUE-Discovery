@@ -14,6 +14,10 @@
 | :---: | :---: |
 | ![OLED 128x32 Output](docs/STM8S003K3OLED128X32.png) | ![STM8SVALUE-Discovery Board](docs/STM8S003K3OLED128X32ph.png) |
 
+|  ADC Readout  1  |  ADC Readout  2 |
+| :---: | :---: |
+| ![Display Screen 1](docs/screen1.jpg) | ![Display Screen 2](docs/screen2.jpg) |
+
 ---
 
 ## 📖 Project Overview
