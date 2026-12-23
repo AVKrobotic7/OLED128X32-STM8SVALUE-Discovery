@@ -6,6 +6,8 @@
 
 ---
 
+> *"Tempestas in mundo digitali novum mundum creabit"* — **AVKrobotics**
+
 ## 📸 Hardware & OLED Display Preview
 
 | OLED 128×32 Text & ADC Output | STM8SVALUE-Discovery (MB1008A) Setup |
